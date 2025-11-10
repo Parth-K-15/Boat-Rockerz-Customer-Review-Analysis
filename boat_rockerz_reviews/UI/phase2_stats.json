@@ -1,0 +1,97 @@
+{
+  "total_reviews": 401,
+  "pos_tags_count": 0,
+  "entities_count": 466,
+  "sentiment": {
+    "positive": 341,
+    "negative": 43,
+    "neutral": 17,
+    "lstm_accuracy": 85.19
+  },
+  "top_adjectives": [
+    [
+      "good",
+      245
+    ],
+    [
+      "nice",
+      100
+    ],
+    [
+      "best",
+      50
+    ],
+    [
+      "awesome",
+      48
+    ],
+    [
+      "sound",
+      41
+    ],
+    [
+      "great",
+      36
+    ],
+    [
+      "excellent",
+      23
+    ],
+    [
+      "overall",
+      23
+    ],
+    [
+      "comfortable",
+      22
+    ],
+    [
+      "much",
+      19
+    ]
+  ],
+  "top_nouns": [
+    [
+      "quality",
+      193
+    ],
+    [
+      "product",
+      183
+    ],
+    [
+      "sound",
+      141
+    ],
+    [
+      "bass",
+      127
+    ],
+    [
+      "battery",
+      84
+    ],
+    [
+      "headphone",
+      74
+    ],
+    [
+      "boat",
+      56
+    ],
+    [
+      "backup",
+      48
+    ],
+    [
+      "price",
+      48
+    ],
+    [
+      "use",
+      38
+    ]
+  ],
+  "top_features": [],
+  "topics_count": 5
+}

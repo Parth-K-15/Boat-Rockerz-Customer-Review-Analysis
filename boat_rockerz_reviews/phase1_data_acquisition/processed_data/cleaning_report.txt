@@ -1,0 +1,87 @@
+======================================================================
+DATA CLEANING & NORMALIZATION REPORT
+======================================================================
+
+Report Generated: 2025-11-09 00:07:33
+Total Reviews Processed: 401
+
+======================================================================
+CLEANING STEPS APPLIED
+======================================================================
+
+1. Character Encoding: Fixed UTF-8 encoding issues
+2. HTML Tags: Removed all HTML tags
+3. URLs: Removed all web URLs
+4. Special Characters: Removed noise, preserved emojis and sentiment punctuation
+5. Case Normalization: Converted to lowercase
+6. Tokenization: Word and sentence tokenization using NLTK
+7. Stop Word Removal: Removed common stop words (kept negations)
+8. Lemmatization: Applied WordNet lemmatizer
+
+======================================================================
+LEMMATIZATION VS STEMMING - JUSTIFICATION
+======================================================================
+
+CHOICE: Lemmatization (WordNet Lemmatizer)
+
+Reasons:
+1. Preserves word meaning: Returns actual dictionary words
+2. Better for sentiment analysis: Maintains semantic relationships
+3. More accurate: Uses vocabulary and morphological analysis
+4. Example: 'better' stays 'better' (vs. stemming: 'bett')
+5. Context-aware: Considers part-of-speech
+
+Stemming (provided for comparison):
+- Faster but less accurate
+- May produce non-words
+- Good for information retrieval, less for analysis
+
+======================================================================
+SAMPLE CLEANING RESULTS
+======================================================================
+
+Sample 1:
+Original: Review after 1week of use
+1. Voice is crisp and clear 7/10
+2. bass is the finest, literally shakes my head 10/10
+3. Connectivity is great. i roam arou...
+Cleaned: Review after 1week of use 1. Voice is crisp and clear 7 10 2. bass is the finest, literally shakes my head 10 10 3. Connectivity is great. i roam arou...
+Sentences: 10
+Tokens: 94 → 63 (after stop word removal)
+Lemmatized: review 1week use 1. voice crisp clear 7 10 2. bass finest literally shake head 10 10 3. connectivity great...
+----------------------------------------------------------------------
+
+Sample 2:
+Original: The sound, built design, comfort everything is just awesome, loved it!...
+Cleaned: The sound, built design, comfort everything is just awesome, loved it!...
+Sentences: 1
+Tokens: 12 → 8 (after stop word removal)
+Lemmatized: sound built design comfort everything awesome loved !...
+----------------------------------------------------------------------
+
+Sample 3:
+Original: All ok  sound & bass quality very good...
+Cleaned: All ok sound bass quality very good...
+Sentences: 1
+Tokens: 7 → 5 (after stop word removal)
+Lemmatized: ok sound bass quality good...
+----------------------------------------------------------------------
+
+Sample 4:
+Original: Osm products killer sound...
+Cleaned: Osm products killer sound...
+Sentences: 1
+Tokens: 4 → 4 (after stop word removal)
+Lemmatized: osm product killer sound...
+----------------------------------------------------------------------
+
+Sample 5:
+Original: I am using it since 8 months... So the things which I experienced are :-
+1 . Sound quality is superb. better than boAt 400.( Used it 6 months)   5 🌟
+2...
+Cleaned: I am using it since 8 months... So the things which I experienced are - 1 . Sound quality is superb. better than boAt 400. Used it 6 months 5 🌟 2. Bas...
+Sentences: 9
+Tokens: 87 → 62 (after stop word removal)
+Lemmatized: using since 8 month thing experienced 1 sound quality superb better boat 400. used 6 month 5 🌟 2. bass...
+----------------------------------------------------------------------
+

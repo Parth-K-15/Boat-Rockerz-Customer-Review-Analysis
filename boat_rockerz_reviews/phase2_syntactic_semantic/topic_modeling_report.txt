@@ -1,0 +1,41 @@
+======================================================================
+TOPIC MODELING REPORT (LSA)
+======================================================================
+
+Generated: 2025-11-09 01:28:48
+Total Reviews Analyzed: 401
+Number of Topics: 5
+
+======================================================================
+IDENTIFIED TOPICS
+======================================================================
+
+Topic 1: Overall Experience
+Keywords: good, product, quality, sound, sound quality, bass, nice, good product, awesome, battery
+Description: General satisfaction and overall product experience, emphasizing good
+
+Topic 2: Overall Experience
+Keywords: product, nice product, nice, good product, awesome product, awesome, product boat, boat, 1500, product bass
+Description: General satisfaction and overall product experience, emphasizing product
+
+Topic 3: Overall Experience
+Keywords: good product, good, product, good sound, product good, bass good, worth, overall good, good quality, sounds
+Description: General satisfaction and overall product experience, emphasizing good product
+
+Topic 4: Overall Experience
+Keywords: awesome, awesome product, good product, just, product, best, headphone, buy, awesome sound, amazing
+Description: General satisfaction and overall product experience, emphasizing awesome
+
+Topic 5: Value Price
+Keywords: money, value, value money, love, amazing, just, loved, product value, colour, like
+Description: Customers evaluate price-to-performance ratio and value for money
+
+======================================================================
+CUSTOMER PERCEPTION INSIGHTS
+======================================================================
+
+Based on the identified topics, customers perceive the boAt Rockerz 450 as:
+
+1. Primary discussion areas: Value Price, Overall Experience
+2. Most emphasized features: good, product
+3. Key selling points emerge from topics focusing on quality and performance

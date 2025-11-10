@@ -1,0 +1,36 @@
+# Netlify Configuration
+[build]
+  # Publish the entire directory (since it's a static site)
+  publish = "."
+  
+  # No build command needed (pure static HTML/JS/JSON)
+  command = ""
+
+# Redirect all 404s to index.html for client-side routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Optional: Exclude Python files from deployment
+# (Netlify will still deploy them, but this documents intent)
+[build.environment]
+  NODE_VERSION = "18"
+
+# Headers for security and caching
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer-when-downgrade"
+
+[[headers]]
+  for = "*.json"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

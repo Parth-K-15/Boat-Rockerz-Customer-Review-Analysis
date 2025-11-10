@@ -1,0 +1,65 @@
+======================================================================
+SEMANTIC SIMILARITY ANALYSIS REPORT
+======================================================================
+
+Generated: 2025-11-09 01:29:38
+Total Reviews Analyzed: 401
+Features Analyzed: 8
+
+======================================================================
+SEMANTIC ASSOCIATIONS
+======================================================================
+
+SOUND:
+  Word2Vec: bluetooth, bass, headphone, good, like
+  TF-IDF: quality, good, bass, battery, nice
+  Strong associations: bass, good
+  Insight: Customers associate sound quality with bass, music, and audio experience
+
+QUALITY:
+  Word2Vec: aux, good, one, like, n't
+  TF-IDF: sound, good, bass, build, best
+  Strong associations: good
+  Insight: Quality discussions linked to build, product value, and overall experience
+
+BASS:
+  Word2Vec: sound, good, ear, use, 's
+  TF-IDF: sound, good, quality, battery, nice
+  Strong associations: good, sound
+  Insight: Bass mentioned alongside sound quality and music listening
+
+BATTERY:
+  Word2Vec: build, good, use, sound, n't
+  TF-IDF: backup, life, hour, back, good
+  Strong associations: good
+  Insight: Battery concerns focus on backup time and charging
+
+BLUETOOTH:
+  Word2Vec: sound, good, not, u, like
+  TF-IDF: connect, aux, problem, first, android
+  Insight: Bluetooth associated with connectivity and pairing experience
+
+COMFORTABLE:
+  Word2Vec: not, good, like, use, hr
+  TF-IDF: design, wonderful, continuously, nice, not
+  Strong associations: not
+  Insight: Comfort relates to ear fit and wearing experience
+
+PRICE:
+  Word2Vec: quality, 5, product, cable, battery
+  TF-IDF: range, good, great, point, bass
+  Insight: Price discussions tied to value for money and budget considerations
+
+DESIGN:
+  Word2Vec: good, sound, bass, ear, bluetooth
+  TF-IDF: comfortable, wonderful, normal, backup, perfect
+  Insight: Design comments linked to looks, build, and aesthetics
+
+======================================================================
+KEY FINDINGS
+======================================================================
+
+Vector semantic analysis reveals:
+1. Word2Vec captures semantic relationships based on context
+2. TF-IDF similarity shows term co-occurrence patterns
+3. Common similar words indicate strong conceptual links

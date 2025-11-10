@@ -1,0 +1,30 @@
+{
+  "total_reviews": 401,
+  "topics_count": 5,
+  "data_files": {
+    "cleaned_reviews": "c:\\Users\\DELL\\Desktop\\New folder (5)\\boat_rockerz_reviews\\phase1_data_acquisition\\processed_data\\cleaned_reviews.json",
+    "sentiment_reviews": "c:\\Users\\DELL\\Desktop\\New folder (5)\\boat_rockerz_reviews\\phase2_syntactic_semantic\\sentiment_reviews.json",
+    "pos_tagged": "c:\\Users\\DELL\\Desktop\\New folder (5)\\boat_rockerz_reviews\\phase2_syntactic_semantic\\pos_tagged_reviews.json",
+    "ner_reviews": "c:\\Users\\DELL\\Desktop\\New folder (5)\\boat_rockerz_reviews\\phase2_syntactic_semantic\\ner_reviews.json",
+    "topic_modeling": "c:\\Users\\DELL\\Desktop\\New folder (5)\\boat_rockerz_reviews\\phase2_syntactic_semantic\\topic_modeling_results.json",
+    "semantic_similarity": "c:\\Users\\DELL\\Desktop\\New folder (5)\\boat_rockerz_reviews\\phase2_syntactic_semantic\\semantic_similarity_results.json"
+  },
+  "sentiment_distribution": {
+    "positive": 341,
+    "negative": 43,
+    "neutral": 17
+  },
+  "requirements_met": {
+    "Review Summarization": {
+      "cleaned_text": true,
+      "sentiment_scores": true,
+      "lemmatized_tokens": true
+    },
+    "Question Answering": {
+      "topics_available": true,
+      "sentiment_labels": true,
+      "features_extracted": true,
+      "similarity_data": true
+    }
+  }
+}

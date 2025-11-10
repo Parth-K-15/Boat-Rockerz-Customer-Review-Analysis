@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>boAt Rockerz 450 - NLP Review Analysis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1F3C88 0%, #2D5AA0 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* Hero Section with Product */
+        .hero-section {
+            background: white;
+            border-radius: 30px;
+            padding: 50px;
+            margin-bottom: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .product-showcase {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .product-image-container {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-image-container:hover {
+            transform: scale(1.05);
+        }
+
+        .product-image {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .flipkart-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #2874F0;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(40, 116, 240, 0.3);
+        }
+
+        .product-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #2874F0 0%, #1a5bbf 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(40, 116, 240, 0.3);
+        }
+
+        .product-link-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(40, 116, 240, 0.5);
+        }
+
+        .stats-section {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .hero-header {
+            margin-bottom: 20px;
+        }
+
+        .hero-header h1 {
+            font-size: 3em;
+            color: #1F3C88;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .hero-header .subtitle {
+            font-size: 1.3em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #4FC3F7 0%, #29B6F6 100%);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 0.95em;
+            box-shadow: 0 4px 15px rgba(79, 195, 247, 0.3);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #4FC3F7;
+        }
+
+        .stat-card:nth-child(1) { border-left-color: #667eea; }
+        .stat-card:nth-child(2) { border-left-color: #f093fb; }
+        .stat-card:nth-child(3) { border-left-color: #4facfe; }
+        .stat-card:nth-child(4) { border-left-color: #FFA726; }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .stat-card .number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #1F3C88;
+            margin-bottom: 5px;
+        }
+
+        .stat-card .label {
+            font-size: 0.9em;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .phase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .phase-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .phase-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .phase-header {
+            padding: 30px;
+            color: white;
+            text-align: center;
+        }
+
+        .phase-1 .phase-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .phase-2 .phase-header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .phase-3 .phase-header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .phase-header h2 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .phase-header .phase-subtitle {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+        .phase-body {
+            padding: 30px;
+        }
+
+        .phase-body ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .phase-body li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #333;
+        }
+
+        .phase-body li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4FC3F7;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 100%;
+            padding: 15px 30px;
+            background: #1F3C88;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            border: 2px solid #1F3C88;
+        }
+
+        .btn:hover {
+            background: white;
+            color: #1F3C88;
+            transform: scale(1.05);
+        }
+
+        .documentation {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-top: 40px;
+        }
+
+        .documentation h3 {
+            color: #1F3C88;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            text-align: center;
+        }
+
+        .doc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .doc-link {
+            display: block;
+            padding: 20px;
+            background: #F8F9FA;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            border-left: 4px solid #4FC3F7;
+        }
+
+        .doc-link:hover {
+            background: #1F3C88;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .doc-link .doc-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .doc-link .doc-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+
+        .doc-link .doc-desc {
+            font-size: 0.85em;
+            opacity: 0.8;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-section {
+                grid-template-columns: 1fr;
+                padding: 40px 30px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 30px 20px;
+            }
+
+            .hero-header h1 {
+                font-size: 2em;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .phase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section with Product Image and Stats -->
+        <div class="hero-section">
+            <!-- Left: Product Image -->
+            <div class="product-showcase">
+                <div class="product-image-container">
+                    <div class="flipkart-badge">Flipkart</div>
+                    <img src="Boat_Rockerz.png" 
+                         alt="boAt Rockerz 450" 
+                         class="product-image">
+                </div>
+                <a href="https://www.flipkart.com/boat-rockerz-450-40mm-drivers-15h-battery-stream-ad-free-music-via-app-bluetooth/p/itm63c56116216a6?pid=ACCFQKGCGHHCDNHT&fm=organic&ppt=None&ppn=None&ssid=bsgexspbnk0000001762785343272" 
+                   class="product-link-btn" 
+                   target="_blank">
+                    <span>🛒</span>
+                    <span>View on Flipkart</span>
+                </a>
+            </div>
+
+            <!-- Right: Header and Stats -->
+            <div class="stats-section">
+                <div class="hero-header">
+                    <h1>🎧 boAt Rockerz 450</h1>
+                    <div class="subtitle">Comprehensive NLP Review Analysis</div>
+                    <span class="hero-badge">Classical NLP • No Transformers • 100% Interpretable</span>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="number">401</div>
+                        <div class="label">Reviews Analyzed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">85.19%</div>
+                        <div class="label">LSTM Accuracy</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">3</div>
+                        <div class="label">Phases Complete</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">10</div>
+                        <div class="label">Customer Questions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase Cards -->
+        <div class="phase-grid">
+            <!-- Phase 1 -->
+            <div class="phase-card phase-1">
+                <div class="phase-header">
+                    <h2>Phase 1</h2>
+                    <div class="phase-subtitle">Data Acquisition & Preprocessing</div>
+                </div>
+                <div class="phase-body">
+                    <ul>
+                        <li>401 reviews scraped from Flipkart</li>
+                        <li>22 Hindi reviews translated</li>
+                        <li>10-step cleaning pipeline</li>
+                        <li>Language detection (n-gram)</li>
+                        <li>Lemmatization with NLTK</li>
+                    </ul>
+                    <a href="UI/phase1.html" class="btn">View Phase 1 Dashboard</a>
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="phase-card phase-2">
+                <div class="phase-header">
+                    <h2>Phase 2</h2>
+                    <div class="phase-subtitle">Syntactic & Semantic Analysis</div>
+                </div>
+                <div class="phase-body">
+                    <ul>
+                        <li>POS tagging (5,736 tokens)</li>
+                        <li>NER extraction (466 entities)</li>
+                        <li>Sentiment: VADER + TextBlob + LSTM</li>
+                        <li>Topic modeling with LSA (5 topics)</li>
+                        <li>Word2Vec CBOW (473 vocab, 100D)</li>
+                    </ul>
+                    <a href="UI/phase2.html" class="btn">View Phase 2 Dashboard</a>
+                </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="phase-card phase-3">
+                <div class="phase-header">
+                    <h2>Phase 3</h2>
+                    <div class="phase-subtitle">Advanced Analysis & Insights</div>
+                </div>
+                <div class="phase-body">
+                    <ul>
+                        <li>5 summarization methods (660 sentences)</li>
+                        <li>Customer-oriented Q&A (10 questions)</li>
+                        <li>Aspect-based analysis (6 aspects)</li>
+                        <li>Sentiment highlights (best/worst)</li>
+                        <li>Data-driven recommendations</li>
+                    </ul>
+                    <a href="UI/phase3.html" class="btn">View Phase 3 Dashboard</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documentation -->
+        <div class="documentation">
+            <h3>📚 Documentation & Guides</h3>
+            <div class="doc-grid">
+                <a href="https://github.com/Parth-K-15/boAt-Rockerz-450-Customer-Review-and-Analysis/blob/main/README.md" class="doc-link" target="_blank">
+                    <div class="doc-icon">🚀</div>
+                    <div class="doc-title">How to Start UI</div>
+                    <div class="doc-desc">Launch dashboard server & access methods</div>
+                </a>
+
+                <a href="https://github.com/Parth-K-15/boAt-Rockerz-450-Customer-Review-and-Analysis/blob/main/README.md" class="doc-link" target="_blank">
+                    <div class="doc-icon">📁</div>
+                    <div class="doc-title">Folder Structure</div>
+                    <div class="doc-desc">Complete file organization & usage</div>
+                </a>
+
+                <a href="https://github.com/Parth-K-15/boAt-Rockerz-450-Customer-Review-and-Analysis/blob/main/README.md" class="doc-link" target="_blank">
+                    <div class="doc-icon">⚡</div>
+                    <div class="doc-title">Execution Commands</div>
+                    <div class="doc-desc">Run project from start to finish</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Last Updated: November 10, 2025</p>
+            <p>Classical NLP Project - Parth Kathane CSE(AI&ML)</p>
+        </div>
+    </div>
+
+    <script>
+        // Add smooth scroll and animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add fade-in animation
+            const cards = document.querySelectorAll('.phase-card, .stat-card, .documentation');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+
+            // Log analytics (for demonstration)
+            console.log('%c🎧 boAt Rockerz 450 NLP Analysis Dashboard', 'font-size: 20px; color: #1F3C88; font-weight: bold;');
+            console.log('%cProject Status: All Phases Complete ✅', 'font-size: 14px; color: #4FC3F7;');
+            console.log('%cTotal Reviews: 401 | LSTM Accuracy: 85.19%', 'font-size: 12px; color: #666;');
+        });
+    </script>
+</body>
+</html>

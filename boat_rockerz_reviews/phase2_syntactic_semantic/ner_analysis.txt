@@ -1,0 +1,85 @@
+======================================================================
+NAMED ENTITY RECOGNITION & INFORMATION EXTRACTION
+======================================================================
+
+Generated: 2025-11-09 01:14:42
+
+ENTITY LABELS:
+  CARDINAL: 197
+  DATE: 76
+  PERSON: 66
+  ORG: 49
+  TIME: 29
+  ORDINAL: 11
+  GPE: 8
+  LOC: 7
+  PRODUCT: 6
+  WORK_OF_ART: 4
+  NORP: 4
+  QUANTITY: 3
+  LAW: 3
+  FAC: 2
+  EVENT: 1
+
+TOP ENTITIES:
+  Bass: 24
+  450: 22
+  5: 20
+  1: 11
+  2: 10
+  400: 10
+  Flipkart: 9
+  one: 8
+  3: 7
+  10: 6
+  4: 6
+  40: 6
+  Awesome: 5
+  first: 5
+  999: 5
+  1500: 5
+  Battery: 4
+  5 5: 4
+  Rockerz: 4
+  510: 4
+  100: 4
+  Superb: 3
+  1 month: 3
+  two: 3
+  3 months: 3
+  15: 3
+  9: 2
+  10 4: 2
+  Matt: 2
+  8 months: 2
+  10 10: 2
+  15 hours: 2
+  6: 2
+  3.: 2
+  Sound: 2
+  few days: 2
+  one hour: 2
+  😃: 2
+  4.7 5: 2
+  2 hours: 2
+  3 hours: 2
+  First: 2
+  3 years: 2
+  1st: 2
+  half: 2
+  more than 2 hours: 2
+  Android: 2
+  80: 2
+  2 days: 2
+  10 days: 2
+
+PRODUCT FEATURES ANALYSIS:
+  Sound: 177 (44.1%)
+  Quality: 155 (38.7%)
+  Bass: 117 (29.2%)
+  Battery: 87 (21.7%)
+  Comfort: 84 (20.9%)
+  Price: 80 (20.0%)
+  Design: 77 (19.2%)
+  Build: 46 (11.5%)
+  Connectivity: 38 (9.5%)

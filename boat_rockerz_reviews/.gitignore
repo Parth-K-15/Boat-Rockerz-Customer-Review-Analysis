@@ -1,0 +1,146 @@
+# ===============================================
+# Python
+# ===============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Distribution / Packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Unit test / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===============================================
+# IDE / Editors
+# ===============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ===============================================
+# Operating System
+# ===============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===============================================
+# Logs
+# ===============================================
+*.log
+logs/
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================================
+# Temporary Files
+# ===============================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.cache
+
+# ===============================================
+# Project-Specific (boAt Rockerz Reviews)
+# ===============================================
+
+# KEEP these files (needed for UI dashboards):
+# ✅ phase1_data_acquisition/processed_data/cleaned_reviews.json
+# ✅ phase2_syntactic_semantic/sentiment_reviews.json
+# ✅ phase2_syntactic_semantic/pos_tagged_reviews.json
+# ✅ phase2_syntactic_semantic/ner_results.json
+# ✅ phase2_syntactic_semantic/topic_modeling_results.json
+# ✅ phase2_syntactic_semantic/semantic_similarity_results.json
+# ✅ phase3_advanced_analysis/review_summaries.json
+# ✅ phase3_advanced_analysis/qa_customer_oriented.json
+
+# EXCLUDE these files (large ML models - optional to include):
+# Note: These are NOT needed for UI deployment
+# Uncomment the lines below if you want to exclude them from git:
+
+# ML Models (large files)
+# phase2_syntactic_semantic/*.h5
+# phase2_syntactic_semantic/*.bin
+# phase2_syntactic_semantic/word2vec_model.bin
+
+# Vectorizers & Matrices (can be regenerated)
+# phase2_syntactic_semantic/*.pkl
+# phase2_syntactic_semantic/*.npy
+# phase2_syntactic_semantic/bow_matrix.npy
+# phase2_syntactic_semantic/tfidf_matrix.npy
+# phase2_syntactic_semantic/bow_vectorizer.pkl
+# phase2_syntactic_semantic/tfidf_vectorizer.pkl
+# phase2_syntactic_semantic/sentiment_tokenizer.pkl
+# phase2_syntactic_semantic/tfidf_word_vectorizer.pkl
+
+# Intermediate data files (optional - these are large)
+# phase1_data_acquisition/processed_data/raw_reviews.json
+# phase1_data_acquisition/processed_data/translated_reviews.json
+
+# Old/deprecated files
+phase3_advanced_analysis/question_answering.py
+phase3_advanced_analysis/qa_results.json
+
+# Text reports (optional - human-readable versions of JSON)
+# *.txt
+# phase3_advanced_analysis/*.txt
+
+# ===============================================
+# Git LFS (Large File Storage) - if you use it
+# ===============================================
+# Track large files with Git LFS instead of excluding them
+# Run: git lfs track "*.h5" "*.bin" "*.npy"

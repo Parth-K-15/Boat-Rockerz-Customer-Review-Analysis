@@ -1,0 +1,608 @@
+{
+  "features_analyzed": [
+    "sound",
+    "quality",
+    "bass",
+    "battery",
+    "bluetooth",
+    "comfortable",
+    "price",
+    "design"
+  ],
+  "word2vec_similarity": {
+    "sound": [
+      [
+        "bluetooth",
+        0.9996059536933899
+      ],
+      [
+        "bass",
+        0.9996007084846497
+      ],
+      [
+        "headphone",
+        0.9995967149734497
+      ],
+      [
+        "good",
+        0.9995744824409485
+      ],
+      [
+        "like",
+        0.9995743632316589
+      ]
+    ],
+    "quality": [
+      [
+        "aux",
+        0.9995372891426086
+      ],
+      [
+        "good",
+        0.9995257258415222
+      ],
+      [
+        "one",
+        0.99952232837677
+      ],
+      [
+        "like",
+        0.999509871006012
+      ],
+      [
+        "n't",
+        0.9994935393333435
+      ]
+    ],
+    "bass": [
+      [
+        "sound",
+        0.9996007680892944
+      ],
+      [
+        "good",
+        0.9995440244674683
+      ],
+      [
+        "ear",
+        0.9995406270027161
+      ],
+      [
+        "use",
+        0.9995215535163879
+      ],
+      [
+        "'s",
+        0.999521017074585
+      ]
+    ],
+    "battery": [
+      [
+        "build",
+        0.9996058940887451
+      ],
+      [
+        "good",
+        0.9995951056480408
+      ],
+      [
+        "use",
+        0.9995669722557068
+      ],
+      [
+        "sound",
+        0.9995308518409729
+      ],
+      [
+        "n't",
+        0.999520480632782
+      ]
+    ],
+    "bluetooth": [
+      [
+        "sound",
+        0.9996059536933899
+      ],
+      [
+        "good",
+        0.9995558857917786
+      ],
+      [
+        "not",
+        0.99955153465271
+      ],
+      [
+        "u",
+        0.9995248913764954
+      ],
+      [
+        "like",
+        0.9995081424713135
+      ]
+    ],
+    "comfortable": [
+      [
+        "not",
+        0.9994177222251892
+      ],
+      [
+        "good",
+        0.9993489980697632
+      ],
+      [
+        "like",
+        0.9993325471878052
+      ],
+      [
+        "use",
+        0.9993183612823486
+      ],
+      [
+        "hr",
+        0.9993037581443787
+      ]
+    ],
+    "price": [
+      [
+        "quality",
+        0.9992994070053101
+      ],
+      [
+        "5",
+        0.9992947578430176
+      ],
+      [
+        "product",
+        0.9992665648460388
+      ],
+      [
+        "cable",
+        0.9992497563362122
+      ],
+      [
+        "battery",
+        0.9992334842681885
+      ]
+    ],
+    "design": [
+      [
+        "good",
+        0.9994998574256897
+      ],
+      [
+        "sound",
+        0.9994353652000427
+      ],
+      [
+        "bass",
+        0.9994236826896667
+      ],
+      [
+        "ear",
+        0.9994112849235535
+      ],
+      [
+        "bluetooth",
+        0.999403715133667
+      ]
+    ]
+  },
+  "tfidf_similarity": {
+    "sound": [
+      [
+        "quality",
+        0.6114748209816203
+      ],
+      [
+        "good",
+        0.5188900638512276
+      ],
+      [
+        "bass",
+        0.4101043606300033
+      ],
+      [
+        "battery",
+        0.23803296287884135
+      ],
+      [
+        "nice",
+        0.2164860147287358
+      ]
+    ],
+    "quality": [
+      [
+        "sound",
+        0.6114748209816203
+      ],
+      [
+        "good",
+        0.4424631085995943
+      ],
+      [
+        "bass",
+        0.3401131081066262
+      ],
+      [
+        "build",
+        0.3251036408352422
+      ],
+      [
+        "best",
+        0.31444660661826385
+      ]
+    ],
+    "bass": [
+      [
+        "sound",
+        0.4101043606300033
+      ],
+      [
+        "good",
+        0.34945764021864906
+      ],
+      [
+        "quality",
+        0.3401131081066262
+      ],
+      [
+        "battery",
+        0.2501210675864477
+      ],
+      [
+        "nice",
+        0.24559707820168647
+      ]
+    ],
+    "battery": [
+      [
+        "backup",
+        0.7320169650841926
+      ],
+      [
+        "life",
+        0.3394859335764378
+      ],
+      [
+        "hour",
+        0.3274059428348617
+      ],
+      [
+        "back",
+        0.2981204328963786
+      ],
+      [
+        "good",
+        0.2933530279618424
+      ]
+    ],
+    "bluetooth": [
+      [
+        "connect",
+        0.39762742247427163
+      ],
+      [
+        "aux",
+        0.36443549529520036
+      ],
+      [
+        "problem",
+        0.31146771299937154
+      ],
+      [
+        "first",
+        0.30623249653856666
+      ],
+      [
+        "android",
+        0.29680773165125784
+      ]
+    ],
+    "comfortable": [
+      [
+        "design",
+        0.33072518066111806
+      ],
+      [
+        "wonderful",
+        0.23729500804016834
+      ],
+      [
+        "continuously",
+        0.17565637362605374
+      ],
+      [
+        "nice",
+        0.17297916909182637
+      ],
+      [
+        "not",
+        0.17186251239856545
+      ]
+    ],
+    "price": [
+      [
+        "range",
+        0.37992223653324586
+      ],
+      [
+        "good",
+        0.2404412762419348
+      ],
+      [
+        "great",
+        0.20326499582500157
+      ],
+      [
+        "point",
+        0.1989356040019884
+      ],
+      [
+        "bass",
+        0.19023829236515707
+      ]
+    ],
+    "design": [
+      [
+        "comfortable",
+        0.33072518066111806
+      ],
+      [
+        "wonderful",
+        0.27653812010998563
+      ],
+      [
+        "normal",
+        0.2635897517873881
+      ],
+      [
+        "backup",
+        0.26151493499520795
+      ],
+      [
+        "perfect",
+        0.21834816345420813
+      ]
+    ]
+  },
+  "interpretations": {
+    "sound": {
+      "feature": "sound",
+      "word2vec_similar": [
+        "bluetooth",
+        "bass",
+        "headphone",
+        "good",
+        "like"
+      ],
+      "tfidf_similar": [
+        "quality",
+        "good",
+        "bass",
+        "battery",
+        "nice"
+      ],
+      "common_similar": [
+        "bass",
+        "good"
+      ],
+      "insights": "Customers associate sound quality with bass, music, and audio experience"
+    },
+    "quality": {
+      "feature": "quality",
+      "word2vec_similar": [
+        "aux",
+        "good",
+        "one",
+        "like",
+        "n't"
+      ],
+      "tfidf_similar": [
+        "sound",
+        "good",
+        "bass",
+        "build",
+        "best"
+      ],
+      "common_similar": [
+        "good"
+      ],
+      "insights": "Quality discussions linked to build, product value, and overall experience"
+    },
+    "bass": {
+      "feature": "bass",
+      "word2vec_similar": [
+        "sound",
+        "good",
+        "ear",
+        "use",
+        "'s"
+      ],
+      "tfidf_similar": [
+        "sound",
+        "good",
+        "quality",
+        "battery",
+        "nice"
+      ],
+      "common_similar": [
+        "good",
+        "sound"
+      ],
+      "insights": "Bass mentioned alongside sound quality and music listening"
+    },
+    "battery": {
+      "feature": "battery",
+      "word2vec_similar": [
+        "build",
+        "good",
+        "use",
+        "sound",
+        "n't"
+      ],
+      "tfidf_similar": [
+        "backup",
+        "life",
+        "hour",
+        "back",
+        "good"
+      ],
+      "common_similar": [
+        "good"
+      ],
+      "insights": "Battery concerns focus on backup time and charging"
+    },
+    "bluetooth": {
+      "feature": "bluetooth",
+      "word2vec_similar": [
+        "sound",
+        "good",
+        "not",
+        "u",
+        "like"
+      ],
+      "tfidf_similar": [
+        "connect",
+        "aux",
+        "problem",
+        "first",
+        "android"
+      ],
+      "common_similar": [],
+      "insights": "Bluetooth associated with connectivity and pairing experience"
+    },
+    "comfortable": {
+      "feature": "comfortable",
+      "word2vec_similar": [
+        "not",
+        "good",
+        "like",
+        "use",
+        "hr"
+      ],
+      "tfidf_similar": [
+        "design",
+        "wonderful",
+        "continuously",
+        "nice",
+        "not"
+      ],
+      "common_similar": [
+        "not"
+      ],
+      "insights": "Comfort relates to ear fit and wearing experience"
+    },
+    "price": {
+      "feature": "price",
+      "word2vec_similar": [
+        "quality",
+        "5",
+        "product",
+        "cable",
+        "battery"
+      ],
+      "tfidf_similar": [
+        "range",
+        "good",
+        "great",
+        "point",
+        "bass"
+      ],
+      "common_similar": [],
+      "insights": "Price discussions tied to value for money and budget considerations"
+    },
+    "design": {
+      "feature": "design",
+      "word2vec_similar": [
+        "good",
+        "sound",
+        "bass",
+        "ear",
+        "bluetooth"
+      ],
+      "tfidf_similar": [
+        "comfortable",
+        "wonderful",
+        "normal",
+        "backup",
+        "perfect"
+      ],
+      "common_similar": [],
+      "insights": "Design comments linked to looks, build, and aesthetics"
+    }
+  },
+  "feature_cooccurrence": {
+    "sound": {
+      "quality": 114,
+      "bass": 72,
+      "battery": 50,
+      "bluetooth": 21,
+      "comfortable": 10,
+      "price": 27,
+      "design": 24
+    },
+    "quality": {
+      "sound": 114,
+      "bass": 64,
+      "battery": 42,
+      "bluetooth": 15,
+      "comfortable": 14,
+      "price": 25,
+      "design": 23
+    },
+    "bass": {
+      "sound": 72,
+      "quality": 64,
+      "battery": 39,
+      "bluetooth": 11,
+      "comfortable": 8,
+      "price": 21,
+      "design": 18
+    },
+    "battery": {
+      "sound": 50,
+      "quality": 42,
+      "bass": 39,
+      "bluetooth": 14,
+      "comfortable": 8,
+      "price": 12,
+      "design": 14
+    },
+    "bluetooth": {
+      "sound": 21,
+      "quality": 15,
+      "bass": 11,
+      "battery": 14,
+      "comfortable": 2,
+      "price": 3,
+      "design": 8
+    },
+    "comfortable": {
+      "sound": 10,
+      "quality": 14,
+      "bass": 8,
+      "battery": 8,
+      "bluetooth": 2,
+      "price": 2,
+      "design": 9
+    },
+    "price": {
+      "sound": 27,
+      "quality": 25,
+      "bass": 21,
+      "battery": 12,
+      "bluetooth": 3,
+      "comfortable": 2,
+      "design": 8
+    },
+    "design": {
+      "sound": 24,
+      "quality": 23,
+      "bass": 18,
+      "battery": 14,
+      "bluetooth": 8,
+      "comfortable": 9,
+      "price": 8
+    }
+  }
+}

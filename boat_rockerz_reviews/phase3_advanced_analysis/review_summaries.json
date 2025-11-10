@@ -1,0 +1,215 @@
+{
+  "tfidf_summary": [
+    [
+      "Its a nice product GOOD PRODUCT IN THS PRICE LOOKS GOOD SOUND IS GOOD BASS IS GOOD CONNECTIVITY IS ALSO GOOD BATTERY BACKUP IS ALSO VERY GOOD FROM THE DAY I GET THESE HEADPHONE I GOT 80 BATTERY CHARGED NOW AFTER AFTER 36 HOURS I HAVE USED IT STILL I HAVE 40 BATTERY REMAINING THATS REALLY AMAZING GUYS MUST TRY THIS VALUE FOR MONEY SURELY",
+      5.86990103552696
+    ],
+    [
+      "Headphone are really good I am music lover so it just perfect for me Best bass, best song, control treble Only one problem Cannot use it for a longer period of time ear pain after 3 to 4 hours Battery is super i use it daily for 5-6 hours so charging lasts till 3 days Value of money product😃",
+      5.532418431531066
+    ],
+    [
+      "I must say it's awesome sounds quality is pretty good to much bass good for jogging and gaming battery backup is too good it's last more than 10-15 hours once fully charged two facilities in this once is connect with Bluetooth and the other one is Aux both can use i just love it.",
+      5.228544020868436
+    ],
+    [
+      "Sound quality was good battery backup I am not impressed with but it's not bad it's decent but what I don't like is it's not comfortable ears actually starting paining in the 15mins after you put the on the cushion is definitely a good one but the size of the cushion pad is the reason of this aching only if the size of the pad is a better it was a perfect💯 product and boat rockerz 510 is that perfect one",
+      5.093476872887307
+    ],
+    [
+      "Perfectly comfortable Design is too good Sound is high level Better sound quality with aux cable ,bluetooth lowers quality sound these thing disappointed After product is too good and light weight",
+      4.990210309154655
+    ]
+  ],
+  "centroid_summary": [
+    [
+      "A very good product and sound quality so best",
+      0.642825117775594
+    ],
+    [
+      "Good sound quality Awesome bass Nice product in this price range.",
+      0.6353631712637425
+    ],
+    [
+      "Very good bass and sound quality.",
+      0.6313705709334312
+    ],
+    [
+      "Best battery backup, nice bass and sound quality is very good .",
+      0.6240652709585017
+    ],
+    [
+      "I love these headphones🎧 design is good, sound and bass is good, quality is amazing, battery backup is also good.",
+      0.6146092200678734
+    ]
+  ],
+  "cluster_summary": [
+    [
+      "very nice product",
+      0.8480556300391018,
+      0
+    ],
+    [
+      "Sound quality is good",
+      0.789638188781344,
+      1
+    ],
+    [
+      "From Sony shifted to boat.",
+      0.8117907156117712,
+      2
+    ],
+    [
+      "Sound quality and bass are awesome 3 .",
+      0.7044261451061195,
+      3
+    ],
+    [
+      "Headphone are really good I am music lover so it just perfect for me Best bass, best song, control treble Only one problem Cannot use it for a longer period of time ear pain after 3 to 4 hours Battery is super i use it daily for 5-6 hours so charging lasts till 3 days Value of money product😃",
+      0.4318737584350713,
+      4
+    ]
+  ],
+  "sentiment_summary": {
+    "positive": [
+      [
+        "Bass is too good Value of money Bujet is best Sound good Must by Mony Help full It's my favourite And very strong bass And value of mony Hd sound and more... Read more... You can buy it thanks Flipkart 😊😊 😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊",
+        0.9998
+      ],
+      [
+        "Really great 👍👍👍👍👍👍👍👍 It's the best headset in this price range.... No doubt....",
+        0.996
+      ],
+      [
+        "It has the master class bass and clear sound 👌👌👌👌👌👌 I started love it 😍😍😍 So go for it.",
+        0.996
+      ]
+    ],
+    "negative": [
+      [
+        "It's really good in terms of sound quality, base and battery backup but when it comes on build quality, it's the worst product I've ever used.",
+        -0.9306
+      ],
+      [
+        "It's been only a month when i bought this and after using a month it just suddenly broke in 2 pieces from the right side of the headphones.",
+        -0.9306
+      ],
+      [
+        "I'm really disappointed.",
+        -0.9306
+      ]
+    ]
+  },
+  "aspect_summary": {
+    "Sound Quality": [
+      {
+        "text": "bass is too good value of money bujet is best sound good must by mony help full it's my favourite and very strong bass and value of mony hd sound and more... read more... you can buy it thanks flipkart 😊😊 😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊",
+        "sentiment": 0.9998,
+        "rating": null
+      },
+      {
+        "text": "really great 👍👍👍👍👍👍👍👍 it's the best headset in this price range.... no doubt.... it has the master class bass and clear sound 👌👌👌👌👌👌 i started love it 😍😍😍 so go for it.",
+        "sentiment": 0.996,
+        "rating": null
+      },
+      {
+        "text": "excellent product i loved it a lot..... 😘😘😘😘😘😘😘 sound quality is just ossm...... and the charger cable, usb cable are provided and with one sticker 😋😋😋😋😁😁😁😁😁😁😁 you people can buy without any hesitation i love it 😘",
+        "sentiment": 0.9948,
+        "rating": null
+      }
+    ],
+    "Battery Life": [
+      {
+        "text": "excellent product i loved it a lot..... 😘😘😘😘😘😘😘 sound quality is just ossm...... and the charger cable, usb cable are provided and with one sticker 😋😋😋😋😁😁😁😁😁😁😁 you people can buy without any hesitation i love it 😘",
+        "sentiment": 0.9948,
+        "rating": null
+      },
+      {
+        "text": "wow excellent and super product with 40mm drivers those can buy this product you will feel it and with aux cable you don't feel the bass was not worst but ok and battery backup was amazing nice and excellent product 🖤🖤🖤🖤",
+        "sentiment": 0.9936,
+        "rating": null
+      },
+      {
+        "text": "i purchased after 1 week ago and it's my personal opinion this 450 is good but sound quality is ok but bass is superb and build quality nice premium quality overall this headphone is good and you want to go good bass than you go 450 otherwise you go other headphone but compare to jbi and 400 rockers more than good 450 but 510 is superb.. because 510 rockerz is good sound and bass and you will listen song of 510 than you won't pain 3 hours regular and 450 you will use 2 hours regular than you",
+        "sentiment": 0.9921,
+        "rating": null
+      }
+    ],
+    "Comfort & Design": [
+      {
+        "text": "really great 👍👍👍👍👍👍👍👍 it's the best headset in this price range.... no doubt.... it has the master class bass and clear sound 👌👌👌👌👌👌 i started love it 😍😍😍 so go for it.",
+        "sentiment": 0.996,
+        "rating": null
+      },
+      {
+        "text": "i purchased after 1 week ago and it's my personal opinion this 450 is good but sound quality is ok but bass is superb and build quality nice premium quality overall this headphone is good and you want to go good bass than you go 450 otherwise you go other headphone but compare to jbi and 400 rockers more than good 450 but 510 is superb.. because 510 rockerz is good sound and bass and you will listen song of 510 than you won't pain 3 hours regular and 450 you will use 2 hours regular than you",
+        "sentiment": 0.9921,
+        "rating": null
+      },
+      {
+        "text": "its a nice product good product in ths price looks good sound is good bass is good connectivity is also good battery backup is also very good from the day i get these headphone i got 80 battery charged now after after 36 hours i have used it still i have 40 battery remaining thats really amazing guys must try this value for money surely",
+        "sentiment": 0.9898,
+        "rating": null
+      }
+    ],
+    "Connectivity": [
+      {
+        "text": "its a nice product good product in ths price looks good sound is good bass is good connectivity is also good battery backup is also very good from the day i get these headphone i got 80 battery charged now after after 36 hours i have used it still i have 40 battery remaining thats really amazing guys must try this value for money surely",
+        "sentiment": 0.9898,
+        "rating": null
+      },
+      {
+        "text": "i am giving this review after using 2 week its a boat rockerz 450 bluetooth headphone, on ear, bluetooth 4.2, with aux, with 8 hour backup, when u open the pack it would look amazing and premium but as first look its always good.",
+        "sentiment": 0.979,
+        "rating": null
+      },
+      {
+        "text": "bluetooth range up to 10 m perfectly working 5 .",
+        "sentiment": 0.9725,
+        "rating": null
+      }
+    ],
+    "Value for Money": [
+      {
+        "text": "bass is too good value of money bujet is best sound good must by mony help full it's my favourite and very strong bass and value of mony hd sound and more... read more... you can buy it thanks flipkart 😊😊 😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊",
+        "sentiment": 0.9998,
+        "rating": null
+      },
+      {
+        "text": "really great 👍👍👍👍👍👍👍👍 it's the best headset in this price range.... no doubt.... it has the master class bass and clear sound 👌👌👌👌👌👌 i started love it 😍😍😍 so go for it.",
+        "sentiment": 0.996,
+        "rating": null
+      },
+      {
+        "text": "its a nice product good product in ths price looks good sound is good bass is good connectivity is also good battery backup is also very good from the day i get these headphone i got 80 battery charged now after after 36 hours i have used it still i have 40 battery remaining thats really amazing guys must try this value for money surely",
+        "sentiment": 0.9898,
+        "rating": null
+      }
+    ],
+    "Build Quality": [
+      {
+        "text": "excellent product i loved it a lot..... 😘😘😘😘😘😘😘 sound quality is just ossm...... and the charger cable, usb cable are provided and with one sticker 😋😋😋😋😁😁😁😁😁😁😁 you people can buy without any hesitation i love it 😘",
+        "sentiment": 0.9948,
+        "rating": null
+      },
+      {
+        "text": "i purchased after 1 week ago and it's my personal opinion this 450 is good but sound quality is ok but bass is superb and build quality nice premium quality overall this headphone is good and you want to go good bass than you go 450 otherwise you go other headphone but compare to jbi and 400 rockers more than good 450 but 510 is superb.. because 510 rockerz is good sound and bass and you will listen song of 510 than you won't pain 3 hours regular and 450 you will use 2 hours regular than you",
+        "sentiment": 0.9921,
+        "rating": null
+      },
+      {
+        "text": "450 rockerz is best in its price range better sound quality easy manual makes its even more great in comparison of other headphones.",
+        "sentiment": 0.9888,
+        "rating": null
+      }
+    ]
+  },
+  "statistics": {
+    "total_reviews": 401,
+    "total_sentences": 660,
+    "positive_reviews": 341,
+    "negative_reviews": 43,
+    "neutral_reviews": 17,
+    "avg_sentiment": 0.5714625935162094
+  }
+}

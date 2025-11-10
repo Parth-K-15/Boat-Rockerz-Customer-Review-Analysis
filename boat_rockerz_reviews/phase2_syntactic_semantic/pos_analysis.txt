@@ -1,0 +1,205 @@
+======================================================================
+POS TAGGING ANALYSIS REPORT
+======================================================================
+
+Generated: 2025-11-09 00:13:26
+Total Reviews: 401
+
+======================================================================
+POS TAG DISTRIBUTION
+======================================================================
+NN           2505 #########################
+JJ           1167 ###########
+RB            436 ####
+CD            390 ###
+VBG           172 #
+VBP           157 #
+VB            146 #
+VBD           140 #
+POS           103 #
+IN             92 
+VBN            72 
+JJS            61 
+NNS            49 
+DT             46 
+.              45 
+NNP            40 
+MD             38 
+RBR            25 
+VBZ            17 
+JJR            13 
+
+======================================================================
+TOP ADJECTIVES (Product Descriptors)
+======================================================================
+good                   245
+nice                   100
+best                    50
+awesome                 48
+sound                   41
+great                   36
+excellent               23
+overall                 23
+comfortable             22
+much                    19
+u                       15
+ear                     15
+build                   14
+low                     14
+clear                   12
+bad                     12
+amazing                 11
+ok                      10
+aux                     10
+super                   10
+poor                     9
+last                     9
+long                     8
+happy                    8
+full                     8
+high                     8
+fine                     8
+perfect                  7
+satisfied                7
+worth                    7
+better                   6
+little                   6
+worst                    6
+black                    5
+average                  5
+wonderful                5
+decent                   5
+mic                      5
+headphone                5
+first                    5
+premium                  4
+small                    4
+tight                    4
+right                    4
+sure                     4
+plastic                  4
+quality                  4
+disappointed             4
+audio                    4
+big                      4
+
+======================================================================
+TOP VERBS (Actions/Experiences)
+======================================================================
+using                   36
+go                      27
+got                     26
+buy                     24
+amazing                 24
+used                    21
+build                   16
+loved                   15
+get                     13
+say                     12
+love                    11
+'m                      11
+awesome                 10
+looking                 10
+rockerz                  9
+flipkart                 9
+use                      8
+give                     7
+bought                   7
+working                  7
+sound                    7
+built                    6
+playing                  6
+listening                6
+look                     6
+feel                     6
+charging                 6
+headset                  6
+work                     6
+connected                5
+make                     5
+think                    5
+satisfied                5
+buying                   5
+left                     5
+aux                      4
+charged                  4
+'re                      4
+made                     4
+wired                    4
+know                     4
+need                     4
+'s                       4
+run                      3
+better                   3
+expected                 3
+according                3
+giving                   3
+provided                 3
+gaming                   3
+
+======================================================================
+TOP NOUNS (Features/Components)
+======================================================================
+quality                193
+product                183
+sound                  141
+bass                   127
+battery                 84
+headphone               74
+boat                    56
+backup                  48
+price                   48
+use                     38
+design                  38
+money                   32
+hour                    31
+range                   27
+value                   27
+look                    23
+month                   21
+day                     20
+love                    20
+cable                   19
+time                    18
+music                   18
+thanks                  16
+aux                     16
+everything              15
+thing                   15
+base                    15
+superb                  14
+headset                 14
+life                    14
+ear                     13
+pain                    12
+review                  11
+problem                 11
+👍                       10
+bluetooth               10
+build                   10
+rockerz                 10
+work                    10
+flipkart                10
+charge                  10
+hr                       9
+wire                     9
+get                      9
+delivery                 9
+volume                   9
+👌                        8
+pubg                     8
+purchase                 8
+song                     8
+
+======================================================================
+INSIGHTS
+======================================================================
+
+Key Product Descriptors (Adjectives):
+- good, nice, best, awesome, sound, great, excellent, overall, comfortable, much
+
+Common Actions (Verbs):
+- using, go, got, buy, amazing, used, build, loved, get, say
+
+Frequently Mentioned Features (Nouns):
+- quality, product, sound, bass, battery, headphone, boat, backup, price, use

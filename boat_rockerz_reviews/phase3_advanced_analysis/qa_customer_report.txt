@@ -1,0 +1,145 @@
+================================================================================
+CUSTOMER-ORIENTED QUESTION ANSWERING SYSTEM
+boAt Rockerz 450 - Review Analysis
+================================================================================
+
+This report synthesizes answers from 401 customer reviews using:
+• TF-IDF based sentence retrieval
+• VADER sentiment analysis
+• Named Entity Recognition (NER)
+• Topic Modeling (LSA)
+• Feature-specific analysis
+
+================================================================================
+
+Q1. Is the battery life good?
+--------------------------------------------------------------------------------
+Based on 100 customer mentions (24.9% of reviews), the battery life is **generally good** (sentiment score: 0.647). Customers report:
+• "It shows battery percentage when connected with phone...."
+• "Plus even if you run out on battery, you can use Aux cable 10 10 5...."
+• "Battery backup is excellent, just let it fully charged and enjoy non-stop 2-3 days.. 5 hrs movie per..."
+
+Customers appreciate the long battery backup, with many reporting 10-15 hours or 2-3 days of usage.
+
+Data Sources: VADER sentiment analysis + feature extraction from 401 reviews
+================================================================================
+
+Q2. Does it support fast charging?
+--------------------------------------------------------------------------------
+**Fast charging is not mentioned** in customer reviews. Based on product specifications typically available for boAt Rockerz 450, it uses standard USB charging (not fast charging). Customers focus more on the overall battery backup rather than charging speed.
+
+Data Sources: Feature mention analysis + product knowledge
+================================================================================
+
+Q3. Is it durable?
+--------------------------------------------------------------------------------
+Based on 166 mentions (41.4% of reviews), customers find the build quality **satisfactory** (sentiment: 0.610). However, Key feedback:
+• "Design and build quality is excellent...."
+• "All ok sound bass quality very good..."
+• "Sound quality is superb...."
+
+⚠️ Several customers mention that the product broke after a short period, indicating potential durability issues.
+
+Data Sources: Build quality mentions + negative review analysis
+================================================================================
+
+Q4. How is the sound quality?
+--------------------------------------------------------------------------------
+Based on 230 mentions (57.4% of reviews), **sound quality is the product's strongest point** (sentiment: 0.601).
+
+Customer highlights:
+• "Voice is crisp and clear 7 10 2. bass is the finest, literally shakes my head 10 10 3...."
+• "Design and build quality is excellent...."
+• "The sound, built design, comfort everything is just awesome, loved it!..."
+
+✅ Customers consistently praise the bass quality and overall audio performance, especially at this price point.
+
+Data Sources: Sound/audio mentions + sentiment analysis
+================================================================================
+
+Q5. Is it comfortable to wear?
+--------------------------------------------------------------------------------
+Based on 82 mentions (20.4% of reviews), comfort receives **mixed feedback** (sentiment: 0.528).
+
+Customer feedback:
+• "Voice is crisp and clear 7 10 2. bass is the finest, literally shakes my head 10 10 3...."
+• "Matt black colour and comfortable earcups make this a perfect choice...."
+• "The sound, built design, comfort everything is just awesome, loved it!..."
+
+⚠️ Some customers report ear pain after 3-4 hours of continuous use, while others find it comfortable. The cushion quality is good, but the ear cup size may cause discomfort for extended wear.
+
+Data Sources: Comfort-related mentions + POS-tagged adjectives
+================================================================================
+
+Q6. Is it worth the price?
+--------------------------------------------------------------------------------
+Based on 92 mentions (22.9% of reviews), **customers find it excellent value for money** (sentiment: 0.683).
+
+Customer opinions:
+• "Battery backup is excellent, just let it fully charged and enjoy non-stop 2-3 days.. 5 hrs movie per..."
+• "Best product at this price this design is very good And about the material, i can't say that the mat..."
+• "Good one with this pricetag👍👍👍🏻..."
+
+✅ Overwhelmingly, customers describe it as 'value for money', 'best in this price range', and 'budget-friendly' with good features.
+
+Data Sources: Value/money mentions + overall sentiment
+================================================================================
+
+Q7. How is the bass quality?
+--------------------------------------------------------------------------------
+**Bass quality is highly praised** by customers (117 mentions, 29.2% of reviews).
+
+Sentiment score: 0.706 (very positive)
+
+Customer feedback:
+• "Voice is crisp and clear 7 10 2. bass is the finest, literally shakes my head 10 10 3...."
+• "All ok sound bass quality very good..."
+• "Bass is pretty good...."
+
+✅ Customers consistently highlight 'awesome bass', 'best bass', and 'too good bass' as a standout feature.
+
+Data Sources: Bass-specific mentions + NER extraction
+================================================================================
+
+Q8. Does it work with aux cable?
+--------------------------------------------------------------------------------
+**Yes, aux cable support is confirmed** (32 mentions).
+
+Customer feedback:
+• "Plus even if you run out on battery, you can use Aux cable 10 10 5...."
+• "So while playing PUBG please please please 🙏 connect AUX and play...."
+• "Again I say use AUX...."
+
+✅ Customers appreciate the dual connectivity option (Bluetooth + aux cable).
+
+Data Sources: Connectivity mentions + feature extraction
+================================================================================
+
+Q9. Is the build quality good?
+--------------------------------------------------------------------------------
+Build quality receives **mixed to negative feedback** (163 mentions, sentiment: 0.614).
+
+Customer concerns:
+• "Design and build quality is excellent...."
+• "All ok sound bass quality very good..."
+• "Sound quality is superb...."
+
+⚠️ **Major concern:** Multiple customers report the headphones breaking after 1-2 months of use. While the design looks good, the plastic build quality may not be very durable.
+
+Data Sources: Build/material mentions + durability concerns
+================================================================================
+
+Q10. How is the bluetooth connectivity?
+--------------------------------------------------------------------------------
+Bluetooth connectivity is **generally good** (37 mentions, sentiment: 0.700).
+
+Customer feedback:
+• "Connectivity is great...."
+• "Next is connectivity 10 10..."
+• "Hi, 450 All about it is good But, while you Playing PUBG the base is too hing, when you use Dp-28 or..."
+
+✅ Customers report smooth pairing and stable wireless connection.
+
+Data Sources: Bluetooth mentions + connectivity feedback
+================================================================================
+

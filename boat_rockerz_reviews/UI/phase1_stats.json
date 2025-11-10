@@ -1,0 +1,10 @@
+{
+  "total_reviews": 401,
+  "total_pages": 49,
+  "duplicates_removed": 443,
+  "english_reviews": 379,
+  "translated_reviews": 22,
+  "total_tokens_initial": 9847,
+  "total_tokens_after_stopwords": 5736,
+  "languages": {}
+}
