@@ -425,16 +425,18 @@ class DataCleaner:
             
             # Cleaning steps applied
             f.write("="*70 + "\n")
-            f.write("CLEANING STEPS APPLIED\n")
+            f.write("10-STEP CLEANING PIPELINE\n")
             f.write("="*70 + "\n\n")
-            f.write("1. Character Encoding: Fixed UTF-8 encoding issues\n")
-            f.write("2. HTML Tags: Removed all HTML tags\n")
-            f.write("3. URLs: Removed all web URLs\n")
-            f.write("4. Special Characters: Removed noise, preserved emojis and sentiment punctuation\n")
-            f.write("5. Case Normalization: Converted to lowercase\n")
-            f.write("6. Tokenization: Word and sentence tokenization using NLTK\n")
-            f.write("7. Stop Word Removal: Removed common stop words (kept negations)\n")
-            f.write("8. Lemmatization: Applied WordNet lemmatizer\n\n")
+            f.write("Step 1: Character Encoding - Fixed UTF-8 encoding issues\n")
+            f.write("Step 2: HTML Tag Removal - Removed all HTML tags (<br/>, <div>, etc.)\n")
+            f.write("Step 3: URL Removal - Removed all web URLs (http, https, www)\n")
+            f.write("Step 4: Special Character Filtering - Removed noise, preserved emojis & sentiment punctuation (!,?)\n")
+            f.write("Step 5: Case Normalization - Converted to lowercase\n")
+            f.write("Step 6: Sentence Tokenization - Split text into sentences using NLTK sent_tokenize\n")
+            f.write("Step 7: Word Tokenization - Split text into words using NLTK word_tokenize\n")
+            f.write("Step 8: Punctuation Removal - Removed pure punctuation tokens (kept sentiment markers)\n")
+            f.write("Step 9: Stop Word Removal - Removed common stop words (preserved negations: no, not, never)\n")
+            f.write("Step 10: Lemmatization - Applied WordNet lemmatizer (chosen over stemming)\n\n")
             
             # Justification for lemmatization
             f.write("="*70 + "\n")

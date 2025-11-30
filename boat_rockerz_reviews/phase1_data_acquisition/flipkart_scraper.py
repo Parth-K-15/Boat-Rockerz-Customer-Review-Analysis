@@ -1,7 +1,4 @@
 """
-Flipkart Review Scraper for boAt Rockerz 450
-Phase 1: Data Acquisition
-
 This script scrapes customer reviews from Flipkart product page.
 Target: Minimum 400 unique review comments
 Product: boAt Rockerz 450 Bluetooth Headphones
@@ -9,6 +6,7 @@ Product: boAt Rockerz 450 Bluetooth Headphones
 
 import requests
 from bs4 import BeautifulSoup
+# simple, lightweight and flexibe 
 import json
 import csv
 import time
